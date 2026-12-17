@@ -1,0 +1,13 @@
+-- ============================================================================
+-- Medical Camp Registration Portal - MySQL Schema Placeholder (Level 1)
+-- Organization: Sysslan IT Solutions
+-- ============================================================================
+-- Note: This file is a structural placeholder for Level 1.
+-- Do NOT execute database operations in Level 1.
+-- Actual table schemas and database queries will be implemented in later levels.
+--
+-- Planned Database: medical_camp_portal
+-- Planned Entities:
+--   1. camps         (Camp Name, Camp Date, Camp Location, Description)
+--   2. registrations (Patient details, Selected Camp, Registration Status)
+-- ============================================================================

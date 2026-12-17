@@ -1,0 +1,207 @@
+/* ==========================================================================
+   Camp Detail Modal Styles
+   ========================================================================== */
+
+.camp-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background-color: rgba(15, 41, 66, 0.65);
+  animation: fadeInBackdrop 180ms ease-out;
+}
+
+@keyframes fadeInBackdrop {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.camp-modal {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 660px;
+  max-height: 90vh;
+  overflow-y: auto;
+  border-radius: var(--radius-xl);
+  background-color: #ffffff;
+  color: var(--color-text-body);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid var(--color-border);
+}
+
+.camp-modal__close {
+  position: absolute;
+  top: 0.9rem;
+  right: 0.9rem;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: var(--radius-full);
+  border: 1px solid var(--color-border);
+  background-color: rgba(255, 255, 255, 0.95);
+  color: var(--color-primary-900);
+  box-shadow: var(--shadow-sm);
+  transition: background-color var(--transition-fast);
+}
+
+.camp-modal__close:hover {
+  background-color: var(--color-primary-50);
+}
+
+.camp-modal__hero {
+  position: relative;
+  aspect-ratio: 16 / 8.5;
+  background-color: var(--color-bg-subtle);
+}
+
+.camp-modal__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.camp-modal__category {
+  position: absolute;
+  bottom: 0.9rem;
+  left: 1.25rem;
+  padding: 0.34rem 0.85rem;
+  border-radius: var(--radius-full);
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  background-color: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-xs);
+}
+
+.camp-modal__content {
+  padding: 1.6rem 1.75rem 1.75rem;
+}
+
+.camp-modal__title {
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 800;
+  color: var(--color-primary-900);
+  margin-bottom: 1.15rem;
+}
+
+.camp-modal__meta-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  margin-bottom: 1.25rem;
+}
+
+@media (min-width: 600px) {
+  .camp-modal__meta-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.camp-modal__meta-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding: 0.8rem 0.9rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-page);
+  border: 1px solid var(--color-border);
+}
+
+.camp-modal__meta-item svg {
+  color: var(--color-teal-600);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.camp-modal__meta-item span {
+  display: block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-text-muted);
+}
+
+.camp-modal__meta-item strong {
+  font-size: 0.86rem;
+  color: var(--color-primary-900);
+}
+
+.camp-modal__desc {
+  font-size: 0.96rem;
+  line-height: 1.68;
+  color: var(--color-text-body);
+  margin-bottom: 1.25rem;
+}
+
+.camp-modal__services {
+  margin-bottom: 1.25rem;
+}
+
+.camp-modal__services h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: 0.65rem;
+}
+
+.camp-modal__services ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.5rem;
+}
+
+@media (min-width: 540px) {
+  .camp-modal__services ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.camp-modal__services li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-body);
+}
+
+.camp-modal__services svg {
+  color: var(--color-teal-600);
+  flex-shrink: 0;
+}
+
+.camp-modal__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-primary-50);
+  border: 1px solid var(--color-primary-200);
+  font-size: 0.86rem;
+  color: var(--color-text-body);
+  margin-bottom: 1.35rem;
+}
+
+.camp-modal__note svg {
+  color: var(--color-primary-600);
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.camp-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,17 @@
+{
+  "name": "medical-camp-portal-backend",
+  "version": "1.0.0",
+  "description": "Backend structure for Medical Camp Registration Portal (Sysslan IT Solutions - Level 1 Setup)",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mysql2": "^3.26.4"
+  }
+}

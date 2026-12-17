@@ -1,0 +1,11 @@
+{
+  "development": {
+    "dialect": "mysql",
+    "host": "localhost",
+    "port": 3306,
+    "database": "medical_camp_portal",
+    "username": "root",
+    "password": "",
+    "note": "Configuration structure only for Level 1. Actual database operations will be implemented in later levels."
+  }
+}

@@ -1,0 +1,102 @@
+/* ==========================================================================
+   Camp Details Page Styles (Level 2)
+   ========================================================================== */
+
+.camp-details-section {
+  padding: clamp(3rem, 5vw, 4.5rem) 0 var(--section-pad-y);
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.camp-details-section .section-heading {
+  scroll-margin-top: calc(var(--header-height) + 1.5rem);
+}
+
+.phase-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 2.5rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-primary-50), var(--color-teal-50));
+  border: 1px solid var(--color-primary-200);
+}
+
+.phase-notice__icon {
+  color: var(--color-primary-600);
+  flex-shrink: 0;
+  margin-top: 0.18rem;
+}
+
+.phase-notice__title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: 0.25rem;
+}
+
+.phase-notice__text {
+  font-size: 0.94rem;
+  color: var(--color-text-body);
+}
+
+/* Responsive Multi-Column Camp Grid */
+.camps-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.65rem;
+  align-items: stretch;
+  margin-bottom: 3.25rem;
+}
+
+@media (min-width: 680px) {
+  .camps-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .camps-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Bottom CTA */
+.camp-details-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: clamp(1.75rem, 3.5vw, 2.5rem);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--color-primary-50) 0%, var(--color-white) 100%);
+  border: 1px solid var(--color-primary-100);
+  box-shadow: var(--shadow-xs);
+}
+
+@media (min-width: 820px) {
+  .camp-details-cta {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.camp-details-cta h3 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: 0.35rem;
+}
+
+.camp-details-cta p {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  max-width: 54ch;
+}
+
+.camp-details-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  flex-shrink: 0;
+}

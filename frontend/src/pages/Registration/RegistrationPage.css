@@ -1,0 +1,107 @@
+/* ==========================================================================
+   Registration Page Styles (Level 3)
+   ========================================================================== */
+
+.registration-section {
+  padding: var(--section-pad-y) 0;
+}
+
+.reg-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (min-width: 960px) {
+  .reg-layout {
+    grid-template-columns: 1.45fr 0.85fr;
+  }
+}
+
+.reg-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.reg-info-box {
+  padding: 1.65rem;
+  border-radius: var(--radius-xl);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.reg-info-box__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 1rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-teal-50);
+  color: var(--color-teal-700);
+}
+
+.reg-info-box h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: 0.75rem;
+}
+
+.reg-info-box ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.reg-info-box li {
+  position: relative;
+  padding-left: 1.1rem;
+  font-size: 0.92rem;
+  color: var(--color-text-body);
+}
+
+.reg-info-box li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-teal-600);
+}
+
+.reg-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  padding: 1.25rem 1.35rem;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(135deg, var(--color-teal-50), var(--color-primary-50));
+  border: 1px solid var(--color-teal-200);
+}
+
+.reg-notice__icon {
+  color: var(--color-teal-700);
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+}
+
+.reg-notice__title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--color-primary-900);
+  margin-bottom: 0.25rem;
+}
+
+.reg-notice__text {
+  font-size: 0.9rem;
+  color: var(--color-text-body);
+  line-height: 1.6;
+}

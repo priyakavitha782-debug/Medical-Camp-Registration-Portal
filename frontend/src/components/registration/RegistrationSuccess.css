@@ -1,0 +1,86 @@
+/* ==========================================================================
+   Registration Success Confirmation Styles
+   ========================================================================== */
+
+.reg-success-card {
+  padding: clamp(2rem, 4vw, 3rem);
+  border-radius: var(--radius-xl);
+  background-color: var(--color-white);
+  border: 1px solid var(--color-teal-200);
+  box-shadow: var(--shadow-md);
+  text-align: center;
+  animation: fadeSlideUp 0.35s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.reg-success-card__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 1.25rem;
+  border-radius: var(--radius-full);
+  background: linear-gradient(135deg, var(--color-teal-50), var(--color-primary-50));
+  color: var(--color-teal-600);
+  border: 2px solid var(--color-teal-200);
+}
+
+.reg-success-card__title {
+  font-size: clamp(1.5rem, 2.8vw, 2rem);
+  font-weight: 800;
+  color: var(--color-primary-900);
+  margin-bottom: 0.65rem;
+}
+
+.reg-success-card__message {
+  font-size: 1.02rem;
+  color: var(--color-text-body);
+  max-width: 52ch;
+  margin-inline: auto;
+  margin-bottom: 1.75rem;
+}
+
+.reg-success-summary {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.9rem;
+  max-width: 540px;
+  margin-inline: auto;
+  margin-bottom: 2rem;
+  text-align: left;
+}
+
+@media (min-width: 540px) {
+  .reg-success-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.reg-success-summary__item {
+  padding: 1rem 1.15rem;
+  border-radius: var(--radius-md);
+  background-color: var(--color-bg-page);
+  border: 1px solid var(--color-border);
+}
+
+.reg-success-summary__item span {
+  display: block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--color-teal-700);
+  margin-bottom: 0.25rem;
+}
+
+.reg-success-summary__item strong {
+  font-size: 0.98rem;
+  color: var(--color-primary-900);
+}
+
+.reg-success-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  justify-content: center;
+}
